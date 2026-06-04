@@ -1,0 +1,4 @@
+sku,name,price,special_price,status,visibility,description,weight,tax_class_name,categories,websites,qty,attribute_set,product_type,color,size,brand,configurable_attributes,configurable_children,shared_catalog
+POLO-NAV-L,"Men's Classic Polo - Navy L",49.95,39.95,1,1,"Premium cotton polo",0.3,"Taxable Goods","Default Category/Men/Shirts",base,150,Default,simple,Navy,L,BigBridge,,,"Default (General)"
+POLO-NAV-M,"Men's Classic Polo - Navy M",49.95,39.95,1,1,"Premium cotton polo",0.3,"Taxable Goods","Default Category/Men/Shirts",base,200,Default,simple,Navy,M,BigBridge,,,"Default (General)"
+POLO-NAV,"Men's Classic Polo - Navy",49.95,,1,4,"Premium cotton polo",0.3,"Taxable Goods","Default Category/Men/Shirts|Default Category/Sale",base,,Default,configurable,,,BigBridge,"color|size","POLO-NAV-L|POLO-NAV-M","Default (General)"

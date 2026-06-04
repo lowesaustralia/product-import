@@ -9,4 +9,14 @@
 		</arguments>
 	</type>
 	<preference for="BigBridge\ProductImport\Api\ProductImportWebApiInterface" type="BigBridge\ProductImport\Api\ProductImportWebApi" />
+	<!-- CSV Import Command with B2B Shared Catalogue support -->
+	<type name="Magento\Framework\Console\CommandListInterface">
+		<arguments>
+			<argument name="commands" xsi:type="array">
+				<item name="bigbridge_csv_import" xsi:type="object">
+					BigBridge\ProductImport\Console\Command\CsvImportCommand
+				</item>
+			</argument>
+		</arguments>
+	</type>
 </config>
