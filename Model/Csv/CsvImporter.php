@@ -42,7 +42,7 @@ class CsvImporter
         }
 
         // First row = headers
-        $headers = fgetcsv($handle);
+        $headers = fgetcsv($handle, separator: ',', enclosure: '"', escape: '\\');
         if ($headers === false) {
             fclose($handle);
             throw new \RuntimeException("CSV file is empty or invalid: {$filePath}");
@@ -62,7 +62,7 @@ class CsvImporter
         }
 
         $lineNumber = 1; // Line 0 = header
-        while (($row = fgetcsv($handle)) !== false) {
+        while (($row = fgetcsv($handle, separator: ',', enclosure: '"', escape: '\\')) !== false) {
             $lineNumber++;
 
             // Skip empty rows
